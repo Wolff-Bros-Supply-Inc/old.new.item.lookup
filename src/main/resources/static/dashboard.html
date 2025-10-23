@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Old/New Item Number Lookup</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <script src="js/dashboard.js" defer></script>
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="vertical-stack">
+        <h1>Old/New Item Lookup</h1>
+        <div class="page-split">
+            <div class="vertical-stack">
+                <div class="form-box">
+                    <form id="lookupForm">
+                        <label for="lookupNumber">Enter an item number</label>
+                        <input type="text" id="lookupNumber" name="lookupNumber" required>
+                        <button type="submit">LOOKUP</button>
+                    </form>
+                </div>
+                <div class="lookup-box">
+                    <div class="results">
+                        <h2>Results</h2>
+                        <p><strong>Old Item Number -</strong> <span id="oldItemNumbers"></span></p>
+                        <p><strong>Current Item Number -</strong> <span id="currentItemNumber"></span></p>
+                        <p><strong>Short Item Number -</strong> <span id="shortItemNumber"></span></p>
+                        <p><strong>Item Description -</strong> <span id="itemDescription"></span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="image-box">
+                <div class="product-image">
+                    <img id="productImage" src="" alt="Product Image" class="show" style="display: none;">
+                </div>
+            </div>
+        </div>
+        <div id="spinner" class="spinner" style="display: none;"></div>
+    </div>
+</body>
+</html>
